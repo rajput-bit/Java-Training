@@ -15,7 +15,9 @@ class building{
 		System.out.println(b_kejo.area_land);
 		System.out.println(b_kejo.floors);
 		System.out.println(b_kejo.color	);
-		System.out.println("laxminarayan");	}
+		System.out.println("laxminarayan");	
+		System.out.println("laxminarayan");	
+		}
 	
 
 }
